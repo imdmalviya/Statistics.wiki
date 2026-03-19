@@ -51,4 +51,7 @@ IQR = Q3 - Q1: This is the value which is not influenced by anomalies.
 * Low Std Dev: Data points are close to the mean (Consistent)
 * High Std Dev: Data points are spread out (Unpredictable)    
 
+> Bayes Theorem: 
+
+
 
